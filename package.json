@@ -1,0 +1,35 @@
+{
+  "name": "at-skills",
+  "version": "0.1.0",
+  "description": "Install Claude Code skills from the AgenTopology Skills registry.",
+  "author": "Nadav Naveh",
+  "license": "Apache-2.0",
+  "type": "module",
+  "bin": {
+    "at-skills": "bin/at-skills.mjs"
+  },
+  "files": [
+    "bin",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "claude",
+    "claude-code",
+    "skills",
+    "agentopology",
+    "ai-agents",
+    "cli"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/agentopology/at-skills.git"
+  },
+  "homepage": "https://agentopology.com/skills",
+  "bugs": {
+    "url": "https://github.com/agentopology/at-skills/issues"
+  }
+}
